@@ -30,7 +30,7 @@ The purpose of this repository is to organize engineering coursework, improve te
 
 ## Author
 
-Lee Iksan
+Lee UICHAN
 
 Civil Engineering Student
 
